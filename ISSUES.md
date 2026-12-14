@@ -1635,3 +1635,22 @@ closed: 2026-10-24T11:35:21Z
 The MetalSprocketsAddOns package reference uses branch main, so the app gets the GridShader fix for GeometryLite3D 0.2.7 (MetalSprocketsAddOns#109) before it is released. Every other dependency on this branch uses a version requirement. When a release after 0.2.3 is tagged, the reference must go back to a version requirement.
 
 ---
+
+## 81: Room camera mode moves in steps and differs from the splat walk controls
+
++++
+status: new
+priority: medium
+kind: enhancement
+labels: area:camera, effort:s
+created: 2026-12-14T22:00:45Z
++++
+
+Room camera mode (RoomCameraController) moves 0.1 m per key press or key repeat, so movement steps instead of being continuous. Arrow keys turn 5° per press. The pitch springs back to level after every drag, and the camera height is locked at 0.
+
+The splat walk viewer uses Interaction3D's FPV navigator instead: continuous WASD movement and drag-only look. The two first-person modes in the app behave differently.
+
+## Proposed fix (per schwa)
+Use the same Interaction3D FPV controls (FPVNavigator, WASD, drag to look) for Room mode.
+
+---

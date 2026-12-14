@@ -7,22 +7,22 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		4502C67F2F451AE10030C282 /* Interaction3D in Frameworks */ = {isa = PBXBuildFile; productRef = 4502C67E2F451AE10030C282 /* Interaction3D */; };
-		451155A42EC3EF9700C04880 /* GeometryLite3D in Frameworks */ = {isa = PBXBuildFile; productRef = 451155A32EC3EF9700C04880 /* GeometryLite3D */; };
-		452D31B02F15791E0034906D /* Interaction3D in Frameworks */ = {isa = PBXBuildFile; productRef = 452D31AF2F15791E0034906D /* Interaction3D */; };
-		453915A62F74A5DF00D7A039 /* MetalSprocketsGaussianSplats in Frameworks */ = {isa = PBXBuildFile; productRef = 453915A52F74A5DF00D7A039 /* MetalSprocketsGaussianSplats */; };
+		4532F3DA30D084F40046F8D1 /* MetalSprocketsAddOns in Frameworks */ = {isa = PBXBuildFile; productRef = 4532F3D930D084F40046F8D1 /* MetalSprocketsAddOns */; };
+		4535D3D330D084F500350403 /* MetalSprocketsAddOnsShaders in Frameworks */ = {isa = PBXBuildFile; productRef = 4535D3D230D084F500350403 /* MetalSprocketsAddOnsShaders */; };
+		453F46E630D084F60010F2E8 /* MetalSprocketsAddOns in Frameworks */ = {isa = PBXBuildFile; productRef = 453F46E530D084F60010F2E8 /* MetalSprocketsAddOns */; };
+		4541586730D095300097937A /* MetalSprocketsGaussianSplatsDebug in Frameworks */ = {isa = PBXBuildFile; productRef = 4541586630D095300097937A /* MetalSprocketsGaussianSplatsDebug */; };
 		454CBDFB2EF753EC00A16AD0 /* GaussianSplatsPreviewExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 454CBDEC2EF753EC00A16AD0 /* GaussianSplatsPreviewExtension.appex */; platformFilters = (macos, ); settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		45629B962F74A0A200463117 /* MetalSprocketsGaussianSplats in Frameworks */ = {isa = PBXBuildFile; productRef = 45629B952F74A0A200463117 /* MetalSprocketsGaussianSplats */; };
-		45629B982F74A0A200463117 /* Splats in Frameworks */ = {isa = PBXBuildFile; productRef = 45629B972F74A0A200463117 /* Splats */; };
+		45555A7230D084F600EE1C74 /* MetalSprocketsAddOnsShaders in Frameworks */ = {isa = PBXBuildFile; productRef = 45555A7130D084F600EE1C74 /* MetalSprocketsAddOnsShaders */; };
 		456A49122F76029700E7F4A7 /* RadianceSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 456A49112F76029700E7F4A7 /* RadianceSupport */; };
 		456A49142F76029E00E7F4A7 /* RadianceSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 456A49132F76029E00E7F4A7 /* RadianceSupport */; };
-		45AA00012F90000100AA0001 /* MetalSprocketsAddOns in Frameworks */ = {isa = PBXBuildFile; productRef = 45AA00042F90000100AA0001 /* MetalSprocketsAddOns */; };
-		45AA00022F90000100AA0001 /* MetalSprocketsAddOns in Frameworks */ = {isa = PBXBuildFile; productRef = 45AA00042F90000100AA0001 /* MetalSprocketsAddOns */; };
-		45AA00062F90000100AA0001 /* MetalSprocketsAddOnsShaders in Frameworks */ = {isa = PBXBuildFile; productRef = 45AA00052F90000100AA0001 /* MetalSprocketsAddOnsShaders */; };
-		45AA00072F90000100AA0001 /* MetalSprocketsAddOnsShaders in Frameworks */ = {isa = PBXBuildFile; productRef = 45AA00052F90000100AA0001 /* MetalSprocketsAddOnsShaders */; };
+		4579E94130D0952F00C055EF /* MetalSprocketsGaussianSplats in Frameworks */ = {isa = PBXBuildFile; productRef = 4579E94030D0952F00C055EF /* MetalSprocketsGaussianSplats */; };
+		457D1F8830D0953000540ECA /* Splats in Frameworks */ = {isa = PBXBuildFile; productRef = 457D1F8730D0953000540ECA /* Splats */; };
 		45B4CDDB2EF86B8D00BFC1FC /* SwiftZipReader in Frameworks */ = {isa = PBXBuildFile; productRef = 45B4CDDA2EF86B8D00BFC1FC /* SwiftZipReader */; };
-		45DB00012F80000100DB0001 /* MetalSprocketsGaussianSplatsDebug in Frameworks */ = {isa = PBXBuildFile; productRef = 45DB00032F80000100DB0001 /* MetalSprocketsGaussianSplatsDebug */; };
-		45DB00022F80000100DB0001 /* MetalSprocketsGaussianSplatsDebug in Frameworks */ = {isa = PBXBuildFile; productRef = 45DB00032F80000100DB0001 /* MetalSprocketsGaussianSplatsDebug */; };
+		45BE8BAF30D084E8003169F6 /* Interaction3D in Frameworks */ = {isa = PBXBuildFile; productRef = 45BE8BAE30D084E8003169F6 /* Interaction3D */; };
+		45C1B8E630D084E800814E99 /* Interaction3D in Frameworks */ = {isa = PBXBuildFile; productRef = 45C1B8E530D084E800814E99 /* Interaction3D */; };
+		45CC63CF30D0952F007D4500 /* MetalSprocketsGaussianSplatsDebug in Frameworks */ = {isa = PBXBuildFile; productRef = 45CC63CE30D0952F007D4500 /* MetalSprocketsGaussianSplatsDebug */; };
+		45D0305A30D084EA00705249 /* GeometryLite3D in Frameworks */ = {isa = PBXBuildFile; productRef = 45D0305930D084EA00705249 /* GeometryLite3D */; };
+		45E378E930D09530005C363B /* MetalSprocketsGaussianSplats in Frameworks */ = {isa = PBXBuildFile; productRef = 45E378E830D09530005C363B /* MetalSprocketsGaussianSplats */; };
 		45E9BB732EF504C00016C77E /* Sharp in Frameworks */ = {isa = PBXBuildFile; productRef = 45E9BB722EF504C00016C77E /* Sharp */; };
 		45E9BB762EF519850016C77E /* Sharp in Frameworks */ = {isa = PBXBuildFile; productRef = 45E9BB752EF519850016C77E /* Sharp */; };
 /* End PBXBuildFile section */
@@ -115,12 +115,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				45E378E930D09530005C363B /* MetalSprocketsGaussianSplats in Frameworks */,
+				453F46E630D084F60010F2E8 /* MetalSprocketsAddOns in Frameworks */,
+				45C1B8E630D084E800814E99 /* Interaction3D in Frameworks */,
+				4541586730D095300097937A /* MetalSprocketsGaussianSplatsDebug in Frameworks */,
 				456A49122F76029700E7F4A7 /* RadianceSupport in Frameworks */,
-				4502C67F2F451AE10030C282 /* Interaction3D in Frameworks */,
-				453915A62F74A5DF00D7A039 /* MetalSprocketsGaussianSplats in Frameworks */,
-				45DB00012F80000100DB0001 /* MetalSprocketsGaussianSplatsDebug in Frameworks */,
-				45AA00012F90000100AA0001 /* MetalSprocketsAddOns in Frameworks */,
-				45AA00062F90000100AA0001 /* MetalSprocketsAddOnsShaders in Frameworks */,
+				45555A7230D084F600EE1C74 /* MetalSprocketsAddOnsShaders in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -128,17 +128,17 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				45629B982F74A0A200463117 /* Splats in Frameworks */,
-				452D31B02F15791E0034906D /* Interaction3D in Frameworks */,
-				451155A42EC3EF9700C04880 /* GeometryLite3D in Frameworks */,
+				45BE8BAF30D084E8003169F6 /* Interaction3D in Frameworks */,
+				45D0305A30D084EA00705249 /* GeometryLite3D in Frameworks */,
 				456A49142F76029E00E7F4A7 /* RadianceSupport in Frameworks */,
 				45E9BB732EF504C00016C77E /* Sharp in Frameworks */,
-				45629B962F74A0A200463117 /* MetalSprocketsGaussianSplats in Frameworks */,
-				45DB00022F80000100DB0001 /* MetalSprocketsGaussianSplatsDebug in Frameworks */,
-				45AA00022F90000100AA0001 /* MetalSprocketsAddOns in Frameworks */,
-				45AA00072F90000100AA0001 /* MetalSprocketsAddOnsShaders in Frameworks */,
 				45E9BB762EF519850016C77E /* Sharp in Frameworks */,
+				4535D3D330D084F500350403 /* MetalSprocketsAddOnsShaders in Frameworks */,
+				457D1F8830D0953000540ECA /* Splats in Frameworks */,
+				4579E94130D0952F00C055EF /* MetalSprocketsGaussianSplats in Frameworks */,
 				45B4CDDB2EF86B8D00BFC1FC /* SwiftZipReader in Frameworks */,
+				4532F3DA30D084F40046F8D1 /* MetalSprocketsAddOns in Frameworks */,
+				45CC63CF30D0952F007D4500 /* MetalSprocketsGaussianSplatsDebug in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -193,12 +193,12 @@
 			);
 			name = GaussianSplatsPreviewExtension;
 			packageProductDependencies = (
-				4502C67E2F451AE10030C282 /* Interaction3D */,
-				453915A52F74A5DF00D7A039 /* MetalSprocketsGaussianSplats */,
-				45DB00032F80000100DB0001 /* MetalSprocketsGaussianSplatsDebug */,
-				45AA00042F90000100AA0001 /* MetalSprocketsAddOns */,
-				45AA00052F90000100AA0001 /* MetalSprocketsAddOnsShaders */,
 				456A49112F76029700E7F4A7 /* RadianceSupport */,
+				45C1B8E530D084E800814E99 /* Interaction3D */,
+				453F46E530D084F60010F2E8 /* MetalSprocketsAddOns */,
+				45555A7130D084F600EE1C74 /* MetalSprocketsAddOnsShaders */,
+				45E378E830D09530005C363B /* MetalSprocketsGaussianSplats */,
+				4541586630D095300097937A /* MetalSprocketsGaussianSplatsDebug */,
 			);
 			productName = GaussianSplatsPreviewExtension;
 			productReference = 454CBDEC2EF753EC00A16AD0 /* GaussianSplatsPreviewExtension.appex */;
@@ -224,17 +224,17 @@
 			);
 			name = "Radiance-Viewer";
 			packageProductDependencies = (
-				451155A32EC3EF9700C04880 /* GeometryLite3D */,
 				45E9BB722EF504C00016C77E /* Sharp */,
 				45E9BB752EF519850016C77E /* Sharp */,
 				45B4CDDA2EF86B8D00BFC1FC /* SwiftZipReader */,
-				452D31AF2F15791E0034906D /* Interaction3D */,
-				45629B952F74A0A200463117 /* MetalSprocketsGaussianSplats */,
-				45DB00032F80000100DB0001 /* MetalSprocketsGaussianSplatsDebug */,
-				45AA00042F90000100AA0001 /* MetalSprocketsAddOns */,
-				45AA00052F90000100AA0001 /* MetalSprocketsAddOnsShaders */,
-				45629B972F74A0A200463117 /* Splats */,
 				456A49132F76029E00E7F4A7 /* RadianceSupport */,
+				45BE8BAE30D084E8003169F6 /* Interaction3D */,
+				45D0305930D084EA00705249 /* GeometryLite3D */,
+				4532F3D930D084F40046F8D1 /* MetalSprocketsAddOns */,
+				4535D3D230D084F500350403 /* MetalSprocketsAddOnsShaders */,
+				4579E94030D0952F00C055EF /* MetalSprocketsGaussianSplats */,
+				45CC63CE30D0952F007D4500 /* MetalSprocketsGaussianSplatsDebug */,
+				457D1F8730D0953000540ECA /* Splats */,
 			);
 			productName = Radiance;
 			productReference = 457A34552EB3D9AE0001F508 /* Radiance-Viewer.app */;
@@ -268,12 +268,12 @@
 			mainGroup = 457A344C2EB3D9AD0001F508;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				451155A22EC3EF9700C04880 /* XCRemoteSwiftPackageReference "GeometryLite3D" */,
 				45E9BB742EF519850016C77E /* XCRemoteSwiftPackageReference "Sharp" */,
 				45B4CDD92EF86B8D00BFC1FC /* XCRemoteSwiftPackageReference "SwiftZipReader" */,
-				455EE9212F3A679900A753D3 /* XCRemoteSwiftPackageReference "Interaction3D" */,
-				45629B942F74A0A200463117 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */,
-				45AA00032F90000100AA0001 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */,
+				457EFB1530D084DF00441EEB /* XCRemoteSwiftPackageReference "Interaction3D" */,
+				45C4251D30D084E90087CAAF /* XCRemoteSwiftPackageReference "GeometryLite3D" */,
+				45D7F4CE30D084EB0001C5C8 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */,
+				45764E0030D0952E001F6D09 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 457A34562EB3D9AE0001F508 /* Products */;
@@ -452,36 +452,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		451155A22EC3EF9700C04880 /* XCRemoteSwiftPackageReference "GeometryLite3D" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/schwa/GeometryLite3D";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.2.7;
-			};
-		};
-		455EE9212F3A679900A753D3 /* XCRemoteSwiftPackageReference "Interaction3D" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/schwa/Interaction3D";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.1.15;
-			};
-		};
-		45629B942F74A0A200463117 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */ = {
+		45764E0030D0952E001F6D09 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/schwa/MetalSprocketsGaussianSplats";
 			requirement = {
 				kind = upToNextMinorVersion;
-				minimumVersion = 0.2.3;
+				minimumVersion = 0.3.0;
 			};
 		};
-		45AA00032F90000100AA0001 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */ = {
+		457EFB1530D084DF00441EEB /* XCRemoteSwiftPackageReference "Interaction3D" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/schwa/MetalSprocketsAddOns";
+			repositoryURL = "https://github.com/schwa/Interaction3D";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.2.4;
+				minimumVersion = 0.2.2;
 			};
 		};
 		45B4CDD92EF86B8D00BFC1FC /* XCRemoteSwiftPackageReference "SwiftZipReader" */ = {
@@ -490,6 +474,22 @@
 			requirement = {
 				kind = upToNextMinorVersion;
 				minimumVersion = 0.0.3;
+			};
+		};
+		45C4251D30D084E90087CAAF /* XCRemoteSwiftPackageReference "GeometryLite3D" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/schwa/GeometryLite3D";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.3.1;
+			};
+		};
+		45D7F4CE30D084EB0001C5C8 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/schwa/MetalSprocketsAddOns";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.2.8;
 			};
 		};
 		45E9BB742EF519850016C77E /* XCRemoteSwiftPackageReference "Sharp" */ = {
@@ -503,35 +503,30 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		4502C67E2F451AE10030C282 /* Interaction3D */ = {
+		4532F3D930D084F40046F8D1 /* MetalSprocketsAddOns */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 455EE9212F3A679900A753D3 /* XCRemoteSwiftPackageReference "Interaction3D" */;
-			productName = Interaction3D;
+			package = 45D7F4CE30D084EB0001C5C8 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */;
+			productName = MetalSprocketsAddOns;
 		};
-		451155A32EC3EF9700C04880 /* GeometryLite3D */ = {
+		4535D3D230D084F500350403 /* MetalSprocketsAddOnsShaders */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 451155A22EC3EF9700C04880 /* XCRemoteSwiftPackageReference "GeometryLite3D" */;
-			productName = GeometryLite3D;
+			package = 45D7F4CE30D084EB0001C5C8 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */;
+			productName = MetalSprocketsAddOnsShaders;
 		};
-		452D31AF2F15791E0034906D /* Interaction3D */ = {
+		453F46E530D084F60010F2E8 /* MetalSprocketsAddOns */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 455EE9212F3A679900A753D3 /* XCRemoteSwiftPackageReference "Interaction3D" */;
-			productName = Interaction3D;
+			package = 45D7F4CE30D084EB0001C5C8 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */;
+			productName = MetalSprocketsAddOns;
 		};
-		453915A52F74A5DF00D7A039 /* MetalSprocketsGaussianSplats */ = {
+		4541586630D095300097937A /* MetalSprocketsGaussianSplatsDebug */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 45629B942F74A0A200463117 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */;
-			productName = MetalSprocketsGaussianSplats;
+			package = 45764E0030D0952E001F6D09 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */;
+			productName = MetalSprocketsGaussianSplatsDebug;
 		};
-		45629B952F74A0A200463117 /* MetalSprocketsGaussianSplats */ = {
+		45555A7130D084F600EE1C74 /* MetalSprocketsAddOnsShaders */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 45629B942F74A0A200463117 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */;
-			productName = MetalSprocketsGaussianSplats;
-		};
-		45629B972F74A0A200463117 /* Splats */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 45629B942F74A0A200463117 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */;
-			productName = Splats;
+			package = 45D7F4CE30D084EB0001C5C8 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */;
+			productName = MetalSprocketsAddOnsShaders;
 		};
 		456A49112F76029700E7F4A7 /* RadianceSupport */ = {
 			isa = XCSwiftPackageProductDependency;
@@ -541,25 +536,45 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = RadianceSupport;
 		};
-		45AA00042F90000100AA0001 /* MetalSprocketsAddOns */ = {
+		4579E94030D0952F00C055EF /* MetalSprocketsGaussianSplats */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 45AA00032F90000100AA0001 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */;
-			productName = MetalSprocketsAddOns;
+			package = 45764E0030D0952E001F6D09 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */;
+			productName = MetalSprocketsGaussianSplats;
 		};
-		45AA00052F90000100AA0001 /* MetalSprocketsAddOnsShaders */ = {
+		457D1F8730D0953000540ECA /* Splats */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 45AA00032F90000100AA0001 /* XCRemoteSwiftPackageReference "MetalSprocketsAddOns" */;
-			productName = MetalSprocketsAddOnsShaders;
+			package = 45764E0030D0952E001F6D09 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */;
+			productName = Splats;
 		};
 		45B4CDDA2EF86B8D00BFC1FC /* SwiftZipReader */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 45B4CDD92EF86B8D00BFC1FC /* XCRemoteSwiftPackageReference "SwiftZipReader" */;
 			productName = SwiftZipReader;
 		};
-		45DB00032F80000100DB0001 /* MetalSprocketsGaussianSplatsDebug */ = {
+		45BE8BAE30D084E8003169F6 /* Interaction3D */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 45629B942F74A0A200463117 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */;
+			package = 457EFB1530D084DF00441EEB /* XCRemoteSwiftPackageReference "Interaction3D" */;
+			productName = Interaction3D;
+		};
+		45C1B8E530D084E800814E99 /* Interaction3D */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 457EFB1530D084DF00441EEB /* XCRemoteSwiftPackageReference "Interaction3D" */;
+			productName = Interaction3D;
+		};
+		45CC63CE30D0952F007D4500 /* MetalSprocketsGaussianSplatsDebug */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 45764E0030D0952E001F6D09 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */;
 			productName = MetalSprocketsGaussianSplatsDebug;
+		};
+		45D0305930D084EA00705249 /* GeometryLite3D */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 45C4251D30D084E90087CAAF /* XCRemoteSwiftPackageReference "GeometryLite3D" */;
+			productName = GeometryLite3D;
+		};
+		45E378E830D09530005C363B /* MetalSprocketsGaussianSplats */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 45764E0030D0952E001F6D09 /* XCRemoteSwiftPackageReference "MetalSprocketsGaussianSplats" */;
+			productName = MetalSprocketsGaussianSplats;
 		};
 		45E9BB722EF504C00016C77E /* Sharp */ = {
 			isa = XCSwiftPackageProductDependency;

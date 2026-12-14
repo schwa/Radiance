@@ -244,6 +244,7 @@ final class SplatViewModel {
     // MARK: - Render Settings
 
     var renderer: SplatRenderer = .sparkGPU
+    var sortMetric: SplatSortMetric = .viewDepth
     var backgroundColor: Color = .black
     var useSphericalHarmonics: Bool = true
     var showBoundingBoxes: Bool = false

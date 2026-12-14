@@ -157,6 +157,7 @@ private struct SplatRenderingView: View {
                 farClip: farClip,
                 useSphericalHarmonics: useSphericalHarmonics,
                 renderer: viewModel.renderer,
+                sortMetric: viewModel.sortMetric,
                 gridColor: gridColor,
                 showGrid: showReferenceGrid,
                 showAxes: showAxisLines,
@@ -236,6 +237,7 @@ private struct SingleCloudGuidedRenderView: View {
     let farClip: Double
     let useSphericalHarmonics: Bool
     let renderer: SplatRenderer
+    let sortMetric: SplatSortMetric
     let gridColor: Color
     let showGrid: Bool
     let showAxes: Bool
@@ -247,7 +249,7 @@ private struct SingleCloudGuidedRenderView: View {
     @State private var resources: GPUSortResources?
     @State private var resourceBufferID: ObjectIdentifier?
 
-    init(splatCloud: GPUSplatCloud<SparkSplat>, cameraMatrix: simd_float4x4, modelMatrix: simd_float4x4, verticalAngleOfView: Double, nearClip: Double, farClip: Double, useSphericalHarmonics: Bool, renderer: SplatRenderer, gridColor: Color, showGrid: Bool, showAxes: Bool, boundingBoxes: [BoundingBoxInfo], onFrame: @escaping () -> Void) {
+    init(splatCloud: GPUSplatCloud<SparkSplat>, cameraMatrix: simd_float4x4, modelMatrix: simd_float4x4, verticalAngleOfView: Double, nearClip: Double, farClip: Double, useSphericalHarmonics: Bool, renderer: SplatRenderer, sortMetric: SplatSortMetric, gridColor: Color, showGrid: Bool, showAxes: Bool, boundingBoxes: [BoundingBoxInfo], onFrame: @escaping () -> Void) {
         self.splatCloud = splatCloud
         self.cameraMatrix = cameraMatrix
         self.modelMatrix = modelMatrix
@@ -256,6 +258,7 @@ private struct SingleCloudGuidedRenderView: View {
         self.farClip = farClip
         self.useSphericalHarmonics = useSphericalHarmonics
         self.renderer = renderer
+        self.sortMetric = sortMetric
         self.gridColor = gridColor
         self.showGrid = showGrid
         self.showAxes = showAxes
@@ -283,11 +286,11 @@ private struct SingleCloudGuidedRenderView: View {
             switch renderer {
             case .sparkGPU:
                 if let resources, resourceBufferID == ObjectIdentifier(splatCloud.splats.unsafeMTLBuffer) {
-                    try GuidedSplatRenderPass(splatCloud: splatCloud, projectionMatrix: projectionMatrix, modelMatrix: modelMatrix, cameraMatrix: cameraMatrix, drawableSize: drawableSize, useSphericalHarmonics: useSphericalHarmonics, colorLoadAction: splatLoadAction, boxes: boxInstances, resources: resources)
+                    try GuidedSplatRenderPass(splatCloud: splatCloud, projectionMatrix: projectionMatrix, modelMatrix: modelMatrix, cameraMatrix: cameraMatrix, drawableSize: drawableSize, useSphericalHarmonics: useSphericalHarmonics, colorLoadAction: splatLoadAction, boxes: boxInstances, resources: resources, sortMetric: sortMetric)
                 }
 
             case .tileBased:
-                try TileBasedSplatPass(splatCloud: splatCloud, projection: projection, drawableSize: drawableSize, cameraMatrix: cameraMatrix, modelMatrix: modelMatrix, colorLoadAction: splatLoadAction)
+                try TileBasedSplatPass(splatCloud: splatCloud, projection: projection, drawableSize: drawableSize, cameraMatrix: cameraMatrix, modelMatrix: modelMatrix, colorLoadAction: splatLoadAction, sortMetric: sortMetric)
 
             case .stochastic:
                 try RenderPass {
@@ -350,11 +353,13 @@ struct GuidedSplatRenderPass: Element {
     let boxes: [BoxInstance]
     let boundingBox: MetalSprocketsGaussianSplatShaders.BoundingBox3D?
     let resources: GPUSortResources
+    let sortMetric: SplatSortMetric
     let slotIndex: Int
     let sortedIndices: SplatIndices
 
-    init(splatCloud: GPUSplatCloud<SparkSplat>, projectionMatrix: simd_float4x4, modelMatrix: simd_float4x4, cameraMatrix: simd_float4x4, drawableSize: SIMD2<Float>, useSphericalHarmonics: Bool, colorLoadAction: MTLLoadAction?, boxes: [BoxInstance], resources: GPUSortResources, boundingBox: MetalSprocketsGaussianSplatShaders.BoundingBox3D? = nil) throws {
+    init(splatCloud: GPUSplatCloud<SparkSplat>, projectionMatrix: simd_float4x4, modelMatrix: simd_float4x4, cameraMatrix: simd_float4x4, drawableSize: SIMD2<Float>, useSphericalHarmonics: Bool, colorLoadAction: MTLLoadAction?, boxes: [BoxInstance], resources: GPUSortResources, boundingBox: MetalSprocketsGaussianSplatShaders.BoundingBox3D? = nil, sortMetric: SplatSortMetric = .viewDepth) throws {
         self.boundingBox = boundingBox
+        self.sortMetric = sortMetric
         self.splatCloud = splatCloud
         self.projectionMatrix = projectionMatrix
         self.modelMatrix = modelMatrix
@@ -371,7 +376,7 @@ struct GuidedSplatRenderPass: Element {
 
     var body: some Element {
         get throws {
-            try GPUSplatSortComputePass(splatCloud: splatCloud, projectionMatrix: projectionMatrix, modelMatrix: modelMatrix, cameraMatrix: cameraMatrix, resources: resources, slotIndex: slotIndex)
+            try GPUSplatSortComputePass(splatCloud: splatCloud, projectionMatrix: projectionMatrix, modelMatrix: modelMatrix, cameraMatrix: cameraMatrix, sortMetric: sortMetric, resources: resources, slotIndex: slotIndex)
             try RenderPass {
                 try SparkSplatRenderPipeline(
                     splatCloud: splatCloud,

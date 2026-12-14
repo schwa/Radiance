@@ -32,6 +32,12 @@ struct RenderInspector<CullingContent: View>: View {
                         Text(renderer == .sparkGPU ? "Spark (GPU Sort)" : renderer.rawValue.capitalized).tag(renderer)
                     }
                 }
+                Picker("Sort", selection: $viewModel.sortMetric) {
+                    ForEach(SplatSortMetric.allCases, id: \.self) { metric in
+                        Text(metric.displayName).tag(metric)
+                    }
+                }
+                .disabled(viewModel.renderer != .sparkGPU && viewModel.renderer != .tileBased)
             }
             Toggle("Show FPS", isOn: $showFPSOverlay)
             Picker("Frame Rate", selection: $frameRatePreference) {

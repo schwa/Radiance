@@ -1639,11 +1639,13 @@ The MetalSprocketsAddOns package reference uses branch main, so the app gets the
 ## 81: Room camera mode moves in steps and differs from the splat walk controls
 
 +++
-status: new
+status: closed
 priority: medium
 kind: enhancement
 labels: area:camera, effort:s
 created: 2026-12-14T22:00:45Z
+updated: 2026-12-14T22:09:52Z
+closed: 2026-12-14T22:09:52Z
 +++
 
 Room camera mode (RoomCameraController) moves 0.1 m per key press or key repeat, so movement steps instead of being continuous. Arrow keys turn 5° per press. The pitch springs back to level after every drag, and the camera height is locked at 0.
@@ -1652,5 +1654,7 @@ The splat walk viewer uses Interaction3D's FPV navigator instead: continuous WAS
 
 ## Proposed fix (per schwa)
 Use the same Interaction3D FPV controls (FPVNavigator, WASD, drag to look) for Room mode.
+
+- `2026-12-14T22:09:52Z`: Room mode uses Interaction3D FPVNavigator with drag-to-look.
 
 ---

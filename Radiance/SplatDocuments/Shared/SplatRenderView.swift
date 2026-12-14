@@ -199,7 +199,7 @@ private struct SplatRenderingView: View {
                 content.interactiveCamera(rotation: $viewModel.cameraRotation, distance: $viewModel.cameraDistance, target: $viewModel.cameraTarget, mode: .turntable())
 
             case .room:
-                content.roomCameraController(cameraMatrix: $cameraMatrix, cameraHeight: 0)
+                content.roomCameraController(cameraMatrix: $cameraMatrix)
 
             case .spatialScene:
                 content.modifier(SpatialSceneCameraController(transform: $cameraMatrix))

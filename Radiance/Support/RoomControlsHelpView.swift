@@ -17,8 +17,8 @@ struct RoomControlsHelpView: View {
                     .labelStyle(.iconOnly)
                     .buttonStyle(.plain)
                 }
-                Text("W / S: move forward and back · A / D: strafe")
-                Text("↑ / ↓: move · ← / →: turn · Drag: look around")
+                Text("W / S: move forward and back · A / D: strafe · Q / E: down and up")
+                Text("Arrows: look · Drag: look around · Shift: faster")
                 Text("Click the scene to use keyboard controls.")
                     .foregroundStyle(.secondary)
                 Toggle("Don’t show again", isOn: Binding {

@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/schwa/Interaction3D",
       "state" : {
-        "revision" : "ecd7ebee003045dab972b90c1ea6c4dcf6186f8f",
-        "version" : "0.2.2"
+        "revision" : "606b5053379ce7d26de13ebe5d95bd81ed87bc47",
+        "version" : "0.2.3"
       }
     },
     {
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/schwa/MetalSprockets",
       "state" : {
-        "revision" : "bf8ce022914262a9070320007b1c23fa851b3f76",
-        "version" : "0.2.11"
+        "revision" : "bbe37b1f3cae3092294830111deda45439cf6cd6",
+        "version" : "0.3.10"
       }
     },
     {
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/schwa/MetalSprocketsAddOns",
       "state" : {
-        "revision" : "df5f49859d2182eef9ec03227231613f880c142d",
-        "version" : "0.2.8"
+        "revision" : "2afe2f0cdc8de8ac0dceb29dc971256ec5cd6097",
+        "version" : "0.3.2"
       }
     },
     {
@@ -60,8 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/schwa/MetalSprocketsGaussianSplats",
       "state" : {
-        "revision" : "87ee3800a6403a78d2bff3c708e06d7c60642e8a",
-        "version" : "0.3.1"
+        "revision" : "4d8389df94adcc3688d0a1993818f9fc99d6412f",
+        "version" : "0.3.2"
       }
     },
     {

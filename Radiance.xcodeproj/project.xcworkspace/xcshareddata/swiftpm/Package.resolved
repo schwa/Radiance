@@ -1,5 +1,5 @@
 {
-  "originHash" : "4aae673b45363e68bebdf98d8d25339536a2890ddf1a61e44b6822474199e7ab",
+  "originHash" : "dedf760a771c7a2018134f8a78dcf490fe81c3ed7e165f9f5facdd1915b535fa",
   "pins" : [
     {
       "identity" : "geometrylite2d",
@@ -62,15 +62,6 @@
       "state" : {
         "revision" : "87ee3800a6403a78d2bff3c708e06d7c60642e8a",
         "version" : "0.3.1"
-      }
-    },
-    {
-      "identity" : "metalsprocketsparticles",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/schwa/MetalSprocketsParticles",
-      "state" : {
-        "revision" : "37590a849271ec2d4583008f2103bd215a68fe47",
-        "version" : "0.0.5"
       }
     },
     {

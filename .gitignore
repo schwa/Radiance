@@ -6,3 +6,4 @@ xcuserdata/
 .swiftpm/
 *.xcscmblueprint
 Package.resolved
+!Radiance.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
